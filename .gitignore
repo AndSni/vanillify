@@ -22,3 +22,6 @@ keystore.properties
 # Public signing certificate, kept locally for registrations
 design/*.pem
 __pycache__/
+
+# Local work plans (not part of the project)
+plans/
