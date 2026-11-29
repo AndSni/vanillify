@@ -1,0 +1,1 @@
+Fixes "Connecting to Shizuku…" that never ended on some phones and tablets. Shizuku 13.6.0 can't start Vanillify's helper on some Android versions; Vanillify now notices this after 10 seconds and runs its commands through Shizuku directly. It remembers this, so the next start is quick. It also checks again by itself when a connection attempt or a pause ends.
