@@ -23,9 +23,9 @@ Repo: https://github.com/AndSni/vanillify.git
 Binaries: https://github.com/AndSni/vanillify/releases/download/v%v/Vanillify.apk
 
 Builds:
-  - versionName: 0.1.0
-    versionCode: 1
-    commit: 122b95f9f9b22a3b89127580f94bad243594bc41
+  - versionName: 0.1.1
+    versionCode: 2
+    commit: f81525baefb81c83f7ce867e1c80c165941eb2ec
     # The Gradle root is the repo root; F-Droid looks for the output APK under
     # <subdir>/build/outputs/apk, so this must be the app module itself.
     subdir: app
@@ -37,5 +37,5 @@ AllowedAPKSigningKeys: 5e991d051c9ad7047b0aaec601bf08a93a887ea9486cf08fdd27e57df
 AutoUpdateMode: Version
 # Only vX.Y.Z tags are releases; `latest` is CI's rolling pre-release build.
 UpdateCheckMode: Tags ^v[0-9.]+$
-CurrentVersion: 0.1.0
-CurrentVersionCode: 1
+CurrentVersion: 0.1.1
+CurrentVersionCode: 2
